@@ -14,7 +14,7 @@
 > of Matter that follows matter.js as its reference implementation. One
 > binary, no Node.js runtime, a Home Assistant add-on with a web UI, and the
 > entity-to-device-type mapping as its own tested table
-> ([go-hamapping](https://github.com/thingfabric/go-hamapping)).
+> ([go-hamapping](https://github.com/SukramJ/go-hamapping)).
 > Please use it instead.
 
 ---
