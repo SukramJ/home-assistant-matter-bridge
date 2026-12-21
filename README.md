@@ -7,13 +7,14 @@
 > [!WARNING]
 > **This project is no longer maintained and has been archived.**
 >
-> Its successor is [**go-ha2fabric**](https://github.com/SukramJ/go-ha2fabric):
+> Its successor is [**go-ha2fabric**](https://github.com/thingfabric/go-ha2fabric):
 > the same idea — your Home Assistant entities as one bridge for Apple Home,
-> Google Home and Amazon Alexa — rebuilt from scratch in pure Go on
-> [go-fabric](https://github.com/SukramJ/go-fabric), a Go port of the Matter
-> device stack. One static binary, no Node.js runtime, a Home Assistant
-> add-on with a web UI, and the entity-to-device-type mapping as its own
-> tested table ([go-hamapping](https://github.com/SukramJ/go-hamapping)).
+> Google Home and Amazon Alexa — written anew in Go on
+> [go-fabric](https://github.com/thingfabric/go-fabric), a Go implementation
+> of Matter that follows matter.js as its reference implementation. One
+> binary, no Node.js runtime, a Home Assistant add-on with a web UI, and the
+> entity-to-device-type mapping as its own tested table
+> ([go-hamapping](https://github.com/thingfabric/go-hamapping)).
 > Please use it instead.
 
 ---
